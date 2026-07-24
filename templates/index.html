@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand Gesture Controlled Virtual Piano</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎹 Hand Gesture Controlled Virtual Piano</h1>
+        <p>Play piano using your hand gestures.</p>
+    </header>
+
+    <div class="container">
+
+        <div class="camera-box">
+            <img src="{{ url_for('video') }}" alt="Live Camera Feed">
+        </div>
+
+        <div class="instructions">
+            <h2>Instructions</h2>
+
+            <ul>
+                <li>📷 Allow camera access.</li>
+                <li>✋ Show one hand to the webcam.</li>
+                <li>☝️ Move your index finger over the piano keys.</li>
+                <li>🎵 Touch a key to play its sound.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Developed using Flask, OpenCV, MediaPipe and Pygame</p>
+    </footer>
+
+</body>
+</html>
